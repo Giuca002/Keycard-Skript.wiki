@@ -25,7 +25,5 @@ This is the Item you want to use for your keycard item
 
 ## How to make your keycard work in-game 
 It should look something like this where your 2 blocks defines the keycard they must be 3 block below the button on both sides (if you want it to work on both sides) for it to work 
-
-![Example in-game](https://imgur.com/a/gscr3kg)
-https://imgur.com/a/gscr3kg
+![Door in-game](imgur.com/a/gscr3kg)
 
