@@ -1,35 +1,36 @@
 # Options
-Everything needed to configure your Skript will be found under Options: ,it starts at line 8 
+Everything needed to configure your Skript will be found under Options, this starts at line 8 of the file. It should look like this below.
 ```
 options:
 	#Blocks down Dont touch ...3 is default
 	down: 3
 	actionbar: action
-	#if actionbar is set to chat it will display messages in chat if set to action it will be action bar if set to both its both
+	#if actionbar is set to "chat" it will display messages in chat if set to "action" it will be action bar if set to "both" its both
 	#Card Information... ex: {@l1} {@name} <= thats the card layout
 	name: ACCESS CARD
 	l1: &bL1 
-	l2: &6L2 ...ect
+	l2: &6L2 
+        ...
 
 ```
 ## **Down**
-This is how many block down you want your block to be for the keycard reader to work this should not be touched 
+If you read the first guide it mentioned for your colored block to be 3 blocks down here you can change this, but this should not be touched normally. (This is shared across all key cards)
 ```
 	down: 3
 ```
 ### **Action**
-Action is a option of how error and success messages should be told to the player you can choose from "both" to have both, "chat" to display it in the chat, or "action" to display it in the action bar
+Action is a option of how error and success messages should be told to the player. To change this simply write "chat" to display the messages in the chat, write "action" to display the messages to the action bar of the player, and "both" to display it both in the chat and action bar. As seen below it is set to action bar by default. (This is shared across all key cards)
 ```
 	actionbar: action
 ```
 ## **Name:**
-This is the name of the keycard example: this is the name of the keycard the default being "ACCESS CARD" this is shared by all keycards
+This is the suffix of all key cards. By default it is set to "ACCESS CARD", please note if you do not want this just don't include it in the key card when making it. (This is shared across all default key cards)
 ```
 	name: ACCESS CARD
 ```
 
 ## **Level:**
-Level defines what doors your keycard can open
+Level defines what doors your key card can open, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
 ```
 	l1: &bL1 
 	l2: &6L2 
@@ -39,7 +40,7 @@ Level defines what doors your keycard can open
 	m: &9MASTER
 ```
 ## **Error Messages:**
-Error messages are reserved when your keycard is not a high enough level.. and can't open the door
+Error messages are for when your key card is not a high enough level and fails to open the door, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
 ```
 	# Error Messages ...You cant use varibles in error messages or success messages type it manually :(
 	El1: &cYou need a L1 ACCESS CARD or higher.
@@ -49,7 +50,7 @@ Error messages are reserved when your keycard is not a high enough level.. and c
 	El5: &cYou need a L5 ACCESS CARD or higher.
 ```
 ## **Success Messages:**
-Success Messages are reserved when you have open your door successfully 
+Success Messages are for when you have open your door successfully 
 ```
 	# Success Message
 	Sl1: &aAccess Granted.
@@ -59,8 +60,7 @@ Success Messages are reserved when you have open your door successfully
 	Sl5: &aAccess Granted.
 ```
 ## **Blocks:**
-This is the block need for the button to become a keycard reader It will make sense in a bit ...read this page: 
-https://github.com/Giuca002/Keycard-Skript/wiki/Door-in-game
+If you already read the how to make a key card reader page, you can find it [here](https://github.com/Giuca002/Keycard-Skript/wiki/Door-in-game). You will know this is the colored block and you can change it here, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
 ```
 	#Blocks
 	l1block: light blue concrete
@@ -70,7 +70,7 @@ https://github.com/Giuca002/Keycard-Skript/wiki/Door-in-game
 	l5block: purple concrete
 ```
 ## **Buttons:**
-This is button you want to use for your keycard reader
+This is button you want to use for your key card reader, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
 ```
 	#Buttons
 	l1button: stone button
@@ -80,7 +80,7 @@ This is button you want to use for your keycard reader
 	l5button: stone button
 ```
 ## **Keycard Item:**
-This is the Item you want to use for your keycard to be
+This is the Item you want to use for your key card to be, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
 ```
 	#Keycard item block
 	l1item: light blue stained glass pane 
