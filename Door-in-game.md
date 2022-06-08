@@ -1,3 +1,3 @@
-## How to make your keycard reader work in-game 
-It should look something like this where your 2 blocks defines the keycard they must be 3 block below the button on both sides (if you want it to work on both sides) for it to work 
+## How to make your key card reader work in-game 
+To build the key card reader in-game simply place down your door and a block to the side of it. After this refer to your Skript file to see what button to use and then place it down. Now 3 blocks below the block with the button place the colored block, now also refer to your file for which block to use. If you do everything correctly it should look like the image below. Please note this image shows it with the block on both sides. 
 ![](https://raw.githubusercontent.com/Giuca002/Keycard-Skript/main/Door.png)
