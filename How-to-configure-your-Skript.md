@@ -60,7 +60,7 @@ Success Messages are for when you have open your door successfully
 	Sl5: &aAccess Granted.
 ```
 ## **Blocks:**
-If you already read the how to make a key card reader page, you can find it [here](https://github.com/Giuca002/Keycard-Skript/wiki/Door-in-game). You will know this is the colored block and you can change it here, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
+If you already read the how to make a key card reader page, you can find it [here](https://github.com/Giuca002/Keycard-Skript/wiki/Door-in-game). You will know this is the colored block and you can change it here, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--a-new-Keycard).
 ```
 	#Blocks
 	l1block: light blue concrete
@@ -70,7 +70,7 @@ If you already read the how to make a key card reader page, you can find it [her
 	l5block: purple concrete
 ```
 ## **Buttons:**
-This is button you want to use for your key card reader, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
+This is button you want to use for your key card reader, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--a-new-Keycard).
 ```
 	#Buttons
 	l1button: stone button
@@ -80,7 +80,7 @@ This is button you want to use for your key card reader, don't touch this withou
 	l5button: stone button
 ```
 ## **Keycard Item:**
-This is the Item you want to use for your key card to be, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--an-new-Keycard).
+This is the Item you want to use for your key card to be, don't touch this without reading the [card creation guide](https://github.com/Giuca002/Keycard-Skript/wiki/Make--a-new-Keycard).
 ```
 	#Keycard item block
 	l1item: light blue stained glass pane 
@@ -90,4 +90,3 @@ This is the Item you want to use for your key card to be, don't touch this witho
 	l5item: purple stained glass pane
 	mitem: blue stained glass pane
 ```
-
